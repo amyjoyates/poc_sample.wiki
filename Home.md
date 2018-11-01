@@ -1,29 +1,25 @@
-POC Sample Test Plan
+POC Sample
+
+Requirements
 
 
-v1.0 Test Plan
-The purpose of v1.0 is to launch an online store to purchase products.
-The pages on the site should include:
-1.  Home Page
-2.  Product Description Page
-3.  Checkout Page
-4.  Product List/Category Page
+TEST SITE
 
-We will be verifying:
-1.  Layout
-2.  Page functionality
-3.  Product Flow
-4.  Security of personal information
-5.  Performance
-6.  Tag test cases as 1.0
+V1.0
 
-v1.1 Test Plan
+Based on the v1.0 version of the software (located at http://store.demoqa.com/), the Test Suite/Plan should be created against the following pages:
 
-1.  Verify Change in functionality
-    a.  Product List/Category - remove the Meta module in the right hand gutter as well as all other pages
-    b.  Add ability to create reviews on Product Description Page
-    c.  Add the ability to view reviews on Product Description Page
-2.  Add test cases for new functionality and bug fixes and tag as 1.1
-2.  Regression test (layout and functionaly)
-3.  Performance test
-4.  Security check
+Home Page
+Product Description Page
+Checkout Page
+Product List/Category Page
+
+V1.1
+
+The v1.1 version of the site above has not been developed, however, the product team has determined that the following areas should be updated/added:
+
+On the Project List/Category Page, the “Meta” module in the right-hand gutter should be removed
+As well as on any product list pages (example: search results)
+Add the ability to create reviews on Product Description Page
+Add the ability to view reviews on Product Description Page
+
