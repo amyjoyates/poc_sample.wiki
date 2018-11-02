@@ -1,0 +1,2 @@
+Automated tests will comprise those tests that are can be easily repeated and validated.
+Manual tests will be those tests that may change frequently with each release (actual blog posts or feature products)
